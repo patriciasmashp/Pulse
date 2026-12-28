@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Пульс · Threads</title>
+  <!--STYLE-->
+  <header>
+    <svg width="35" height="32" viewBox="0 0 35 32">
+      <path
+        d="M1 17H8L13 5L20 27L26 12L29 17H35"
+        stroke="#b09bff"
+        stroke-width="4"
+        fill="none"
+      /></svg
+    ><strong>Пульс</strong><span> / Threads</span>
+    <div id="status" style="max-width: 65%; line-height: 1.55"></div>
+  </header>
+  <main>
+    <section>
+      <h1>Тренды обсуждений</h1>
+      <select class="right" id="period" aria-label="Период">
+        <option value="6">За 6 часов</option>
+        <option value="2">За 2 часа</option>
+        <option value="12">За 12 часов</option>
+        <option value="24">За сутки</option></select
+      ><button onclick="location.reload()">↻ Обновить</button>
+    </section>
+    <p id="info" class="muted"></p>
+    <div class="tools">
+      <input
+        type="search"
+        id="search"
+        placeholder="Поиск темы"
+        aria-label="Поиск темы"
+      /><select id="cat" aria-label="Категория">
+        <option value="">Все категории</option></select
+      ><select id="geo" aria-label="География">
+        <option value="">Россия и СНГ + без страны*</option>
+        <option value="known">С упоминанием места</option></select
+      ><select id="sort" aria-label="Сортировка">
+        <option value="score">По приросту постов</option>
+        <option value="growth">По росту, %</option>
+        <option value="n">По числу постов</option>
+        <option value="a">По авторам</option></select
+      ><button class="right" id="csv">Скачать CSV</button>
+    </div>
+    <div class="grid">
+      <article>
+        <div class="row muted">
+          <span id="count">Темы</span><span>Динамика</span><span>Посты</span
+          ><span>Авторы</span><span>Рост</span>
+        </div>
+        <div id="list"></div>
+      </article>
+      <aside id="panel"></aside>
+    </div>
+    <details open>
+      <summary>Как читать данные</summary>
+      <p class="muted">
+        * Общая выборка включает посты с кириллицей без указания страны. Страна
+        определяется по упоминаниям в тексте и может отличаться от места
+        проживания. Рост сравнивает два соседних периода равной длины. Прочерк
+        означает нулевую базу. При неполной истории рост может быть завышен.
+        Фразы со знаком ✦ найдены внутри поисковой темы и могут пересекаться.
+        Графики показывают число постов по часам. Черновики составлены по
+        шаблонам.
+      </p>
+    </details>
+  </main>
+  <!--SCRIPTS-->
+</html>

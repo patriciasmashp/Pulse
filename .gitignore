@@ -1,0 +1,37 @@
+# Credentials and private settings
+.env*
+!.env.example
+*.key
+*.pem
+secrets/
+topics.local.json
+
+# Runtime data, exports and local copies
+*.sqlite*
+*.db*
+*.log
+*.csv
+*.zip
+*.bak
+*~
+backup*/
+Demo.html
+exports/
+
+# Python and development tools
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
